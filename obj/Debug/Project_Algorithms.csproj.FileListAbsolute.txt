@@ -1,0 +1,7 @@
+C:\Users\VICTUS\Desktop\Project_Algorithms\Project_Algorithms\Project_Algorithms\bin\Debug\Project_Algorithms.exe.config
+C:\Users\VICTUS\Desktop\Project_Algorithms\Project_Algorithms\Project_Algorithms\bin\Debug\Project_Algorithms.exe
+C:\Users\VICTUS\Desktop\Project_Algorithms\Project_Algorithms\Project_Algorithms\bin\Debug\Project_Algorithms.pdb
+C:\Users\VICTUS\Desktop\Project_Algorithms\Project_Algorithms\Project_Algorithms\obj\Debug\Project_Algorithms.csproj.AssemblyReference.cache
+C:\Users\VICTUS\Desktop\Project_Algorithms\Project_Algorithms\Project_Algorithms\obj\Debug\Project_Algorithms.csproj.CoreCompileInputs.cache
+C:\Users\VICTUS\Desktop\Project_Algorithms\Project_Algorithms\Project_Algorithms\obj\Debug\Project_Algorithms.exe
+C:\Users\VICTUS\Desktop\Project_Algorithms\Project_Algorithms\Project_Algorithms\obj\Debug\Project_Algorithms.pdb
